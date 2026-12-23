@@ -2,7 +2,7 @@
 
 > 多枚葉のカメラ絞り（アイリス）を SVG で再現したページ／ビュー遷移。閉じる → 中身差替 → 開く の 3 フェーズ。架空映像レーベル **REEL ZERO** の short film index に組み込んだ実用デモ。
 
-**Live demo**: `./index.html`
+**Live demo**: https://torifo.github.io/animation-iris-shutter/
 
 ## 概要
 
